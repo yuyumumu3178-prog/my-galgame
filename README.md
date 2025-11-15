@@ -1,0 +1,2 @@
+# my-galgame
+galgame project
